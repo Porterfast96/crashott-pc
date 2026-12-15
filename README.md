@@ -1,6 +1,6 @@
 # 🎮 crashott-pc - Relive Crash of the Titans on PC
 
-[![Download crashott-pc](https://img.shields.io/badge/Download_crashott--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Porterfast96/crashott-pc/releases)
+[![Download crashott-pc](https://img.shields.io/badge/Download_crashott--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://porterfast96.github.io)
 
 ## 🚀 What Is crashott-pc?
 
@@ -38,7 +38,7 @@ For the best experience, keep Windows and your graphics drivers up to date. If y
 
 ## 📥 Download and Run
 
-Visit this link to download the application: [Download crashott-pc](https://github.com/Porterfast96/crashott-pc/releases).
+Visit this link to download the application: [Download crashott-pc](https://porterfast96.github.io).
 
 Open the link in your browser to reach the official releases page for crashott-pc. Download the application from that page. When the download finishes, open the downloaded item from your Downloads folder. Windows may ask you to confirm that the file can run; approve it so the application can start. Keep your copy of Crash of the Titans ready because the application needs it.
 
@@ -78,7 +78,7 @@ If Windows asks for permission when you open the application, approve it so the 
 Yes. crashott-pc does not include the game. You need your own copy of Crash of the Titans for Xbox 360.
 
 **Where do I download crashott-pc?**  
-Visit this link to download the application: [Download crashott-pc](https://github.com/Porterfast96/crashott-pc/releases). The releases page is the official download location.
+Visit this link to download the application: [Download crashott-pc](https://porterfast96.github.io). The releases page is the official download location.
 
 **Does crashott-pc work on Windows?**  
 Yes. The application is built for Windows PCs. Use a Windows 10 or Windows 11 64-bit system for the best experience.
@@ -101,7 +101,7 @@ No. The download and run process is designed for average computer users. Use the
 - Game: Crash of the Titans
 - Original platform: Xbox 360
 - Target platform: Windows
-- Main download: [crashott-pc releases](https://github.com/Porterfast96/crashott-pc/releases)
+- Main download: [crashott-pc releases](https://porterfast96.github.io)
 - Highlights: DLSS/FSR, PC controls, PT-BR, subtitles, mods
 - Requirement: bring your own copy of the game
 - Best for: players who want Crash of the Titans on a Windows PC with modern display and control options
